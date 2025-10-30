@@ -1,0 +1,8 @@
+C:\Users\julio\Documents\Arquitecturas\SISD\bin\Debug\SISD.exe.config
+C:\Users\julio\Documents\Arquitecturas\SISD\bin\Debug\SISD.exe
+C:\Users\julio\Documents\Arquitecturas\SISD\bin\Debug\SISD.pdb
+C:\Users\julio\Documents\Arquitecturas\SISD\obj\Debug\SISD.csproj.AssemblyReference.cache
+C:\Users\julio\Documents\Arquitecturas\SISD\obj\Debug\SISD.csproj.CoreCompileInputs.cache
+C:\Users\julio\Documents\Arquitecturas\SISD\obj\Debug\SISD.exe
+C:\Users\julio\Documents\Arquitecturas\SISD\obj\Debug\SISD.pdb
+C:\Users\julio\Documents\Arquitecturas\SISD\obj\Debug\SISD.exe.config
